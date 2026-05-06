@@ -1,0 +1,116 @@
+/* Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* HERO */
+.hero-bg {
+    background: url('../img/hero.jpg') center/cover no-repeat;
+    height: 350px;
+    border-radius: 15px;
+    position: relative;
+
+    display: flex;
+    align-items: center;      /* tengah vertikal */
+    justify-content: center;  /* tengah horizontal */
+}
+
+/* Overlay */
+.hero-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    border-radius: 15px;
+}
+
+/* Text di atas overlay */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+}
+
+/* Biar teks lebih enak */
+.hero-content h1 {
+    font-weight: 600;
+    font-size: 32px;
+}
+
+.hero-content p {
+    font-weight: 300;
+    font-size: 16px;
+}
+
+/* Card */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Promo */
+.promo-card {
+    border-radius: 15px;
+    padding: 20px;
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    color: white;
+}
+
+.promo-badge {
+    background-color: #ffc107;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.promo-highlight {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Table */
+table {
+    background-color: white;
+}
+
+/* Button */
+.btn {
+    border-radius: 8px;
+}
+
+/* Login */
+.login-container {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.login-image {
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    margin-top: 60px;
+}
